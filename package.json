@@ -1,0 +1,56 @@
+{
+  "name": "glint-syntax",
+  "displayName": "Glint Syntax Highlighting",
+  "description": "Syntax highlighting for Glint's html tagged template literals.",
+  "version": "0.0.1",
+  "publisher": "toddpress",
+  "icon": "glint_logo_256.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Programming Languages"],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "glint.html.injection",
+        "path": "./syntaxes/glint-html-injection.tmLanguage.json",
+        "injectTo": [
+          "source.js",
+          "source.jsx",
+          "source.ts",
+          "source.tsx"
+        ]
+      }
+    ],
+
+    "semanticTokenScopes": [
+      {
+        "language": "javascript",
+        "scopes": [
+          {
+            "selector": "taggedTemplate.html",
+            "language": "html"
+          }
+        ]
+      },
+      {
+        "language": "typescript",
+        "scopes": [
+          {
+            "selector": "taggedTemplate.html",
+            "language": "html"
+          }
+        ]
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toddpress/glint"
+  },
+  "license": "MIT"
+}

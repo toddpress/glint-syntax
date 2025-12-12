@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background with rounded corners -->
+  <rect x="0" y="0" width="512" height="512" rx="96" ry="96" fill="#050505"></rect>
+
+  <!-- Main glint teal color -->
+  <defs>
+    <style>
+      .glint-teal { fill: #18d0d0; }
+      .glint-font {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+
+  <!-- Big "g" -->
+  <text x="256" y="340" text-anchor="middle" class="glint-font glint-teal" font-size="320">
+    g
+  </text>
+
+  <!-- Star + angle brackets above the g -->
+
+  <!-- Left angle bracket "<" -->
+  <text x="188" y="150" text-anchor="middle" class="glint-font glint-teal" font-size="64">
+    &lt;
+  </text>
+  <text x="256" y="150" text-anchor="middle" class="glint-font glint-teal" font-size="64">
+    ✧
+  </text>
+  <!-- Right angle bracket ">" -->
+  <text x="324" y="150" text-anchor="middle" class="glint-font glint-teal" font-size="64">
+    &gt;
+  </text>
+
+  <!-- Starburst in the middle (diamond-ish 4-point star) -->
+  <!-- <path class="glint-teal" d="M256 104
+       276 128
+       256 152
+       236 128
+       Z"></path> -->
+</svg>

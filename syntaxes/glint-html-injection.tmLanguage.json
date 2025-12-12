@@ -1,0 +1,16 @@
+{
+  "scopeName": "glint.html.injection",
+  "injectionSelector": "L:source -comment",
+  "patterns": [
+    {
+      "name": "meta.embedded.block.html.glint",
+      "begin": "(?<=html)\\s*`",
+      "end": "`",
+      "patterns": [
+        {
+          "include": "text.html.basic"
+        }
+      ]
+    }
+  ]
+}
