@@ -13,13 +13,26 @@ VS Code already ships with a full HTML grammar — we simply tell it to apply th
 ## Example
 
 ```js
-const App = () => html`
-  <section>
-    <h3 class="text-lg">Glint MVP v1.4.0</h3>
-    <p>Signals, templating, component system, and TaskBoard demo.</p>
-  </section>
-  <tsp-counter start="5" />
-`;
+import { define, html } from 'glintjs';
+
+define('my-counter', (ctx) => {
+  const { state } = ctx;
+  const count = state.signal(0);
+  const doubled = state.computed(() => count() * 2);
+
+  const increment = () => count(count() + 1);
+
+  ctx.view(() => html`
+    <section>
+      <h3 class="text-lg">Glint Example</h3>
+      <p>Web Components that don't completely suck!</p>
+    </section>
+    <button onclick=${increment}>
+      Count: ${count()}<br> 
+      Doubled: <kbd>count</kbd>&times;2 = ${doubled()}
+    </button>
+  `)
+})
 ```
 
 ---
@@ -30,6 +43,7 @@ const App = () => html`
 - Works in JavaScript and TypeScript
 - Zero config, zero build steps
 - Pure semantic-token contribution — simple, stable, minimal
+- Completely untested!
 
 ---
 
@@ -61,7 +75,7 @@ const App = () => html`
 
 4. Reload VS Code.
 
-You now have first-class Glint template highlighting.a
+You now have first-class Glint template highlighting. Yeeeehaw! 🤠
 
 ---
 
